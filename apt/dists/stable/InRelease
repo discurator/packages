@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Discurator
+Label: Discurator
+Suite: stable
+Codename: stable
+Date: Fri, 01 Jan 2027 15:48:26 UTC
+Architectures: amd64
+Components: main
+Description: The Discurator Agent for Debian and Ubuntu
+Acquire-By-Hash: yes
+SHA256:
+ f8604fac2866896e76384d645e48524d956d3212308503f736bd986c5158afa5 1330 main/binary-amd64/Packages
+ 6f26590a4147fc6c8761aafde22ba9b6239295592f7e247ba7708663fca2b764 658 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEjpEE3M96PPuIOzb5qlc7W86d5okFAms3ysoACgkQqlc7W86d
+5oni1BAAlXtOpNyuhVY2aBax2Ul785l4FGqcJk4wXS+VkCix+/5RuPG+YxLlE3yr
+yNI0Bf+1tiDh1DWRYTQNOYtmCf3gVVkapHvhY/lzkhZYx58JNJCmhr9VvAIobHks
+13O7cIZrmRdWBCR4o138/oGKin/8n9ZFyDIuIQ7oF2z9J9xqjBg8u+zDAeGENak6
+eT6LuzF1wWtr/mg5r8KDNQolv56o49wmtyI6bHQxQm+M6YbCWYAY1D7/+4DSFe5q
+LVZioDMpdJm0kffeqVfjCium+G/GDzK/x4OeYVYIb+f8jpVAV2KaPm0DShmPVe0v
+u3swPH9UOUQwwaWNzMczPrM0ffRp7aTkOlTQBFlMD1OGAR1ZGaB0GiSeBHDLVF4y
+2jJ8wKNmE27TnL48Gv44HWlZUnbVnaU7Zzu25YyeVzoQ/Mq/kMl+iGgYCNtYIIIs
+UPL+hbNk6loB3Iq1z0VylryP4Jb4BnIOmOfIu3JtIY16tIbac6heq73uHBuWps/i
+vTcCu/+5DFcwNoevfy5wM0yotBvrPBNuFt5B6o88O1H6yI6mcGrKYICWOuThxwmi
+VYA5ETwX6iYzSvxd+76U+Gd9cWnYlf162eOc+Hrmg+guY2l+ogDxEk4KbcyPFCSb
+ohDvNbWMPzn5qDLcwienAE6cOmnvLDw6NbJnjvN4ElJbv4N+GlI=
+=8F76
+-----END PGP SIGNATURE-----

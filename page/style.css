@@ -1,0 +1,102 @@
+/* The docs site's colours and fonts, for the book (book.css) and the API
+   reference (reference.css). They're the website's and the app's (the
+   Discurator design system). Each colour is light-dark(<light>, <dark>), so
+   the element's color-scheme picks between them: a code panel is dark in both
+   themes by setting that alone. */
+
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; font-display: swap; src: url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 500; font-display: swap; src: url("fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 600; font-display: swap; src: url("fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 400; font-display: swap; src: url("fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 500; font-display: swap; src: url("fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); }
+
+:root {
+  --d-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --d-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --d-bg: light-dark(#f1eeea, #0d0c0b);
+  --d-fg: light-dark(#1f1b18, #f4f1ee);
+  --d-card: light-dark(#f9f7f4, #161514);
+  --d-pop: light-dark(#fdfcfa, #1c1a19);
+  --d-side: light-dark(#ebe7e2, #121110);
+  --d-secondary: light-dark(#e7e3de, #262320);
+  --d-border: light-dark(#dcd6cf, #2c2926);
+  --d-input: light-dark(#8c857d, #5e5852);
+  --d-window: light-dark(#cfc8c0, #3a3633);
+  --d-mfg: light-dark(#6e6760, #a39d97);
+  --d-mfg-tint: light-dark(#665f58, #a39d97); /* muted text on a tinted background */
+  --d-primary: light-dark(#b55501, #f37502);
+  --d-pfg: light-dark(#fcf6f4, #2a0f00);
+  --d-ptext: light-dark(#9c4a04, #fe8b3f);
+  --d-psub: light-dark(#f7dccc, #391b06);
+  --d-acc: light-dark(#27500a, #c0dd97);
+  --d-accbg: light-dark(#dbe8c6, #173404);
+  --d-sus: light-dark(#5c4a00, #fde68a);
+  --d-susbg: light-dark(#f7ecb5, #3d3200);
+  /* Code panels, which are dark in both */
+  --d-codebg: light-dark(#1c1a19, #121110);
+  --d-codefg: #e9e4df;
+  --d-codemfg: #8f8881;
+}
+
+/* The package repositories' front page. scripts/public_packages.py puts the
+   docs site's colours and fonts (docs/theme/colours.css) before this. It
+   follows the system's light or dark. */
+
+:root { color-scheme: light dark; }
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, p, pre, table { margin: 0; }
+body { background: var(--d-bg); color: var(--d-fg); font: 16px/1.6 var(--d-sans); -webkit-text-size-adjust: 100%; }
+a { color: var(--d-ptext); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--d-primary); outline-offset: 2px; border-radius: 4px; }
+code, pre, td a { font-family: var(--d-mono); }
+h1, h2 { font-weight: 600; letter-spacing: -.01em; }
+h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.02em; }
+h2 { font-size: 18px; line-height: 1.4; }
+
+.wrap { width: 100%; max-width: 880px; margin: 0 auto; padding-inline: 24px; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 24px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--d-fg); font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
+.brand:hover { text-decoration: none; }
+nav { display: flex; gap: 20px; }
+nav a { color: var(--d-mfg); font-size: 15px; }
+nav a:hover { color: var(--d-fg); text-decoration: none; }
+
+main { display: flex; flex-direction: column; gap: 20px; padding-block: 32px 56px; }
+.intro { display: flex; flex-direction: column; gap: 12px; margin-bottom: 12px; }
+.lead { max-width: 640px; color: var(--d-mfg); font-size: 18px; text-wrap: pretty; }
+.small { color: var(--d-mfg); font-size: 14px; }
+.small a:not(:hover), a.small:not(:hover) { text-decoration: underline; text-decoration-color: var(--d-input); text-underline-offset: 3px; }
+.small a, a.small { color: var(--d-fg); }
+.note { max-width: 720px; }
+.go { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
+.i { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.card { display: flex; flex-direction: column; gap: 14px; padding: 20px; border: 1px solid var(--d-border); border-radius: 10px; background: var(--d-card); }
+.head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.head > :last-child { flex: none; }
+.copy { display: none; align-items: center; gap: 6px; height: 32px; padding: 0 10px; border: 1px solid var(--d-border); border-radius: 8px; background: transparent; color: var(--d-mfg); font: 13px/1.5 var(--d-sans); cursor: pointer; }
+.js .copy { display: inline-flex; }
+.copy:hover { background: var(--d-secondary); color: var(--d-fg); }
+pre { color-scheme: dark; padding: 16px 18px; border: 1px solid var(--d-border); border-radius: 8px; background: var(--d-codebg); color: var(--d-codefg); font-size: 14px; line-height: 1.8; overflow-x: auto; }
+code { font-size: .93em; }
+.key { font: 500 15px/1.7 var(--d-mono); overflow-wrap: anywhere; }
+.key + .small { margin-top: -10px; }
+
+section:last-of-type { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { color: var(--d-mfg); font-weight: 500; }
+th, td { padding: 10px 24px 10px 0; border-bottom: 1px solid var(--d-border); text-align: left; white-space: nowrap; }
+th:last-child, td:last-child { padding-right: 0; }
+td a { font-size: 13px; }
+td:first-child { font-weight: 500; }
+
+footer { padding-block: 24px 40px; border-top: 1px solid var(--d-border); }
+
+@media (max-width: 600px) {
+  h1 { font-size: 32px; }
+  .wrap { padding-inline: 16px; }
+  .card { padding: 16px; }
+  pre { font-size: 13px; }
+}

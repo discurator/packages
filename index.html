@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Discurator packages</title>
+<meta name="description" content="The Discurator Agent's signed packages for Fedora, Enterprise Linux, Debian and Ubuntu.">
+<link rel="icon" href="page/favicon.png" sizes="32x32" type="image/png">
+<link rel="icon" href="page/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="page/style.css">
+<script src="page/copy.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" hidden>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+</svg>
+<header class="wrap top">
+  <a class="brand" href="https://discurator.org"><img src="page/mark.svg" alt="" width="28" height="28">Discurator</a>
+  <nav aria-label="Discurator">
+    <a href="https://discurator.org">Website</a>
+    <a href="https://docs.discurator.org">Docs</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="intro">
+    <h1>Packages</h1>
+    <p class="lead">The Discurator Agent, for each Linux machine that rips your CDs or holds your Media libraries. The packages are signed, for x86-64.</p>
+    <p><a class="go" href="https://docs.discurator.org/agent/install.html">The full guide: Installing an Agent<svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a></p>
+  </div>
+
+  <section class="card" aria-labelledby="fedora">
+    <div class="head">
+      <div>
+        <h2 id="fedora">Fedora and Enterprise Linux</h2>
+        <p class="small">Fedora’s two current releases; AlmaLinux, Rocky and RHEL 9 and 10</p>
+      </div>
+      <button class="copy" type="button" data-copy="fedora-commands"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Copy</span></button>
+    </div>
+    <pre id="fedora-commands" tabindex="0" role="group" aria-label="Commands for Fedora and Enterprise Linux">sudo dnf install https://packages.discurator.org/rpm/discurator-release.rpm
+sudo dnf install discurator-agent</pre>
+  </section>
+
+  <section class="card" aria-labelledby="debian">
+    <div class="head">
+      <div>
+        <h2 id="debian">Debian and Ubuntu</h2>
+        <p class="small">Debian 12 and 13; Ubuntu 22.04, 24.04 and 26.04 LTS</p>
+      </div>
+      <button class="copy" type="button" data-copy="debian-commands"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span aria-live="polite">Copy</span></button>
+    </div>
+    <pre id="debian-commands" tabindex="0" role="group" aria-label="Commands for Debian and Ubuntu">curl -fsSLO https://packages.discurator.org/apt/discurator-release.deb
+sudo apt install ./discurator-release.deb
+sudo apt update
+sudo apt install discurator-agent</pre>
+  </section>
+
+  <p class="small note"><code>discurator-release</code> adds the repository and its key, and upgrades keep both up to date. To add the repository’s file yourself instead, take <a href="rpm/discurator.repo">discurator.repo</a> or <a href="apt/discurator.sources">discurator.sources</a>.</p>
+
+  <section class="card" aria-labelledby="key">
+    <div class="head">
+      <div>
+        <h2 id="key">The signing key</h2>
+        <p class="small">dnf shows this fingerprint when it asks to import the key. Check that it’s the same.</p>
+      </div>
+      <a class="small" href="RPM-GPG-KEY-discurator">Download the key</a>
+    </div>
+    <p class="key">8E91 04DC CF7A 3CFB 883B 36F9 AA57 3B5B CE9D E689</p>
+  </section>
+
+  <section aria-labelledby="packages">
+    <h2 id="packages">All packages</h2>
+    <div class="scroll" tabindex="0" role="group" aria-label="All packages">
+    <table>
+      <thead><tr><th scope="col">Version</th><th scope="col">Fedora and Enterprise Linux</th><th scope="col">Debian and Ubuntu</th></tr></thead>
+      <tr><td>1.10.0</td><td><a href="rpm/Packages/discurator-agent-1.10.0-2.x86_64.rpm">discurator-agent-1.10.0-2.x86_64.rpm</a></td><td><a href="apt/pool/main/d/discurator-agent/discurator-agent_1.10.0_amd64.deb">discurator-agent_1.10.0_amd64.deb</a></td></tr>
+      <tr><td>discurator-release 1</td><td><a href="rpm/Packages/discurator-release-1-1.noarch.rpm">discurator-release-1-1.noarch.rpm</a></td><td><a href="apt/pool/main/d/discurator-release/discurator-release_1_all.deb">discurator-release_1_all.deb</a></td></tr>
+    </table>
+    </div>
+  </section>
+</main>
+
+<footer><p class="wrap small">© 2026–2027 The Discurator contributors · MIT License</p></footer>
+</body>
+</html>

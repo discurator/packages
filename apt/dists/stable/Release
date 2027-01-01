@@ -1,0 +1,12 @@
+Origin: Discurator
+Label: Discurator
+Suite: stable
+Codename: stable
+Date: Fri, 01 Jan 2027 15:48:26 UTC
+Architectures: amd64
+Components: main
+Description: The Discurator Agent for Debian and Ubuntu
+Acquire-By-Hash: yes
+SHA256:
+ f8604fac2866896e76384d645e48524d956d3212308503f736bd986c5158afa5 1330 main/binary-amd64/Packages
+ 6f26590a4147fc6c8761aafde22ba9b6239295592f7e247ba7708663fca2b764 658 main/binary-amd64/Packages.gz

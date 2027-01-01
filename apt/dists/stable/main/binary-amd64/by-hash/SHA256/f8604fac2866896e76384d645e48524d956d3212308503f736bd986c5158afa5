@@ -1,0 +1,32 @@
+Package: discurator-agent
+Version: 1.10.0
+Architecture: amd64
+Maintainer: The Discurator contributors <contributors@discurator.invalid>
+Installed-Size: 11806
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), systemd
+Section: sound
+Priority: optional
+Homepage: https://discurator.org
+Description: Agent for Discurator, the CD ripping tracker and media library
+ The Discurator agent runs on the machines that rip CDs and hold Media
+ libraries. It keeps a connection to the Discurator server, reports the
+ machine's optical drives, rips discs with its own ripping engine, and
+ carries out what the server plans.
+Filename: pool/main/d/discurator-agent/discurator-agent_1.10.0_amd64.deb
+Size: 3677228
+SHA256: 67a29ff82b22bb171777383ea2a2ac6f39aeababb85a650daef7fe21eea39a79
+
+Package: discurator-release
+Version: 1
+Architecture: all
+Maintainer: The Discurator contributors <contributors@discurator.invalid>
+Section: misc
+Priority: optional
+Depends: ca-certificates
+Homepage: https://discurator.org
+Description: Discurator's package repository for Debian and Ubuntu
+ The Discurator package repository, which the Discurator Agent is installed
+ from, and the public key it is signed with.
+Filename: pool/main/d/discurator-release/discurator-release_1_all.deb
+Size: 2576
+SHA256: 160d53a3e75bd7a50af437d5965df9d31055ceef85bf1b8e76a7963f57e360c7

@@ -1,0 +1,8 @@
+[discurator]
+name=Discurator
+baseurl=https://packages.discurator.org/rpm
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+skip_if_unavailable=False
+gpgkey=https://packages.discurator.org/RPM-GPG-KEY-discurator
